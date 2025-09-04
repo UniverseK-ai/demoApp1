@@ -1,0 +1,7 @@
+{
+    "applicationName": "demoApp1",
+    "entryPoint": "demo-app1-landing",
+    "componentsDirPath": "web-components",
+    "repository": "https://github.com/UniverseK-ai/demoApp1.git",
+    "theme": "default-theme"
+}
